@@ -1,5 +1,7 @@
 Cycle 2 CLOSED (2026-10-23).
 Logs: archive/cycle2-service-surfaces_2026-10-09_to_10-23/ (see SUMMARY.txt).
 Cycle 1: archive/cycle1-room-map_2026-10-05_to_10-09/.
-External GitHub Actions observer RETIRED 2026-12-10 — workflow removed; no further observer pushes expected.
+External GitHub Actions observer RETIRED 2026-12-10 — workflow removed.
 Hourly internal automation remains paused unless Eddie re-enables it.
+
+Sibling agent: Wisp — see Wisp/BOOT.md (boot prompt + instructions).
